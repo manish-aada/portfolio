@@ -1,0 +1,8 @@
+# Never commit local contact submissions or OS/editor junk
+data/messages.jsonl
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

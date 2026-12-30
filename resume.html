@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Manish Kumar Aada | Web Developer (PHP, Laravel, Node.js)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #edf1f7;
+      color: #0f172a;
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+    }
+    .toolbar {
+      max-width: 840px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: #0f172a;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: #059669;
+      border-color: #059669;
+      color: #fff;
+    }
+    .sheet {
+      max-width: 840px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 14px;
+      padding: 40px 44px;
+      box-shadow: 0 18px 48px rgba(15, 23, 42, 0.1);
+    }
+    header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.95rem;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .role {
+      color: #059669;
+      font-weight: 700;
+      margin-top: 5px;
+      font-size: 0.96rem;
+    }
+    .contact {
+      font-size: 0.83rem;
+      color: #475569;
+      text-align: right;
+      line-height: 1.6;
+    }
+    section {
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #059669;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    p { font-size: 0.88rem; color: #334155; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px 22px;
+      font-size: 0.85rem;
+    }
+    .skills-grid strong { color: #0f172a; }
+    .item { margin-bottom: 12px; }
+    .item:last-child { margin-bottom: 0; }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .item-title { font-weight: 700; font-size: 0.92rem; color: #0f172a; }
+    .item-period { font-size: 0.8rem; color: #64748b; font-weight: 600; }
+    .item-sub { font-size: 0.83rem; color: #059669; font-weight: 600; margin-bottom: 3px; }
+    ul { padding-left: 18px; color: #334155; font-size: 0.85rem; }
+    li { margin-bottom: 3px; }
+    .proj-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 18px;
+    }
+    .proj-box {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .proj-box strong {
+      display: block;
+      font-size: 0.86rem;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+    .proj-box .meta {
+      font-size: 0.76rem;
+      color: #059669;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .proj-box p { font-size: 0.8rem; line-height: 1.45; }
+    @media (max-width: 640px) {
+      .sheet { padding: 24px 18px; }
+      .contact { text-align: left; }
+      .skills-grid, .proj-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .sheet { box-shadow: none; padding: 0; max-width: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="sheet">
+    <header>
+      <div>
+        <h1>Manish Kumar Aada</h1>
+        <div class="role">Web Developer · PHP, Laravel, CodeIgniter, CakePHP &amp; Node.js</div>
+      </div>
+      <div class="contact">
+        <div><strong>Manish.aada05@gmail.com</strong></div>
+        <div>+91-9098864464</div>
+        <div>Sch. No. 94, opp. Bombay Hospital,</div>
+        <div>Indore-452001, Madhya Pradesh</div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Experienced Web Developer with <strong>8 years</strong> of hands-on expertise in PHP frameworks (CodeIgniter, Laravel, CakePHP), Node.js, JavaScript, and full-stack technologies. Skilled in project management, database architecture, server security, and CI/CD pipelines, with strong problem-solving and code optimization skills. Delivered <strong>over 30 projects</strong>, from small applications to full-scale products. Actively uses <strong>AI agents (Claude Code, LLM API &amp; MCP)</strong> for development and testing.
+      </p>
+    </section>
+
+    <section>
+      <h2>Professional Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Back-End:</strong> PHP, Laravel, CodeIgniter, CakePHP, Node.js, WordPress CMS</div>
+        <div><strong>Front-End:</strong> HTML5, CSS, JavaScript, jQuery, AJAX, Bootstrap</div>
+        <div><strong>Databases &amp; Cache:</strong> MySQL, MongoDB, SQLite, Redis, Kafka</div>
+        <div><strong>Cloud &amp; DevOps:</strong> AWS Services, S3 Bucket, Linux, Server Setup, Git, CI/CD</div>
+        <div><strong>Integrations:</strong> REST APIs, Third-Party APIs, Payment Gateways</div>
+        <div><strong>AI Workflow:</strong> AI Agents (Claude Code), AI-Assisted Testing, LLM API &amp; MCP</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Byteme Technology Pvt. Ltd. · Network18 (Vendor)</span>
+          <span class="item-period">2025 — Now</span>
+        </div>
+        <p>Worked on <strong>Forbes, Firstpost, and CNBC-TV18</strong>: WordPress-based CMS development using PHP, Laravel, REST APIs, MySQL, Kafka, and Redis; API integrations and performance optimization. Uses AI agents for coding and testing.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Vollzo Pvt. Ltd.</span>
+          <span class="item-period">2022 — 2024</span>
+        </div>
+        <p>Ship management (Marine PMS) product development using CakePHP and Laravel frameworks.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">OVENT24 Pvt. Ltd.</span>
+          <span class="item-period">2021 — 2022</span>
+        </div>
+        <p>Laravel product development and team coordination.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Reflom Solutions Pvt. Ltd.</span>
+          <span class="item-period">2020 — 2021</span>
+        </div>
+        <p>Worked on Core PHP and CodeIgniter, along with team coordination and management.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Orbit IT Solution</span>
+          <span class="item-period">2018 — 2019</span>
+        </div>
+        <p>Core PHP and CodeIgniter development with REST APIs, MySQL, jQuery, AJAX, and Bootstrap.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Netspace Software Solution Pvt. Ltd.</span>
+          <span class="item-period">2017 — 2018</span>
+        </div>
+        <p>Started career and built strong software development fundamentals.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Portfolio (6 Core · 30+ Delivered)</h2>
+      <div class="proj-grid">
+        <div class="proj-box">
+          <strong>Customer Relationship Management (CRM)</strong>
+          <div class="meta">Team Size: 6 · Laravel, MySQL</div>
+          <p>DB &amp; table schema design, test cases, code optimization, and web admin panel.</p>
+        </div>
+        <div class="proj-box">
+          <strong>Marine Industry (PMS)</strong>
+          <div class="meta">Team Size: 1 · Laravel, MySQL</div>
+          <p>Ship crew, container &amp; maintenance management; customer financial transactions.</p>
+        </div>
+        <div class="proj-box">
+          <strong>School Management System (REST API)</strong>
+          <div class="meta">Team Size: 4 · Node.js, MongoDB</div>
+          <p>DB schema, test cases, optimization, Superadmin &amp; multi-role admin panel.</p>
+        </div>
+        <div class="proj-box">
+          <strong>Ecommerce Online Shopping</strong>
+          <div class="meta">Team Size: 4 · CodeIgniter, MySQL</div>
+          <p>Warehousing, payment gateway, import/export, sales reports, cart &amp; activity tracking.</p>
+        </div>
+        <div class="proj-box">
+          <strong>News Portal</strong>
+          <div class="meta">Team Size: 1 · CodeIgniter, MySQL</div>
+          <p>Admin, blogs &amp; news panel, live streaming, web &amp; mobile responsive UI.</p>
+        </div>
+        <div class="proj-box">
+          <strong>Local Search Engine</strong>
+          <div class="meta">Team Size: 3 · 3+ Months · CI, MySQL</div>
+          <p>Backend PHP service development and database creation/management.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Bachelor of Computer Application (BCA) — 64.88%</strong> (2011–2014), Gyanodaya Institute of Technology (Vikram University)</li>
+        <li><strong>Higher Secondary Certificate (12th) — 51%</strong> (2006–2009), Excellence School, Manasa (M.P. Board, Bhopal)</li>
+        <li><strong>High School Certificate (10th) — 55%</strong> (2005–2006), Excellence School, Manasa (M.P. Board, Bhopal)</li>
+      </ul>
+    </section>
+
+    <section style="margin-bottom:0;">
+      <h2>Additional Highlights</h2>
+      <p>Experienced in mentoring and training fresher developers onto live projects, while continuously adopting new tools and engineering practices.</p>
+    </section>
+  </article>
+</body>
+</html>
