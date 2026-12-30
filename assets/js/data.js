@@ -17,7 +17,7 @@ window.PORTFOLIO_CONFIG = {
     phoneHref: 'tel:+919098864464',
     whatsapp: 'https://wa.me/919098864464',
     github: 'https://github.com/manish-aada',
-    linkedin: 'https://linkedin.com/in/your-username', // Update with your real LinkedIn URL
+    linkedin: 'https://www.linkedin.com/in/manish-aada-b27946108/',
     availability: 'Open to Senior Roles & Full-Stack Projects',
     // Optional for GitHub Pages live contact form (free):
     // Formspree example: 'https://formspree.io/f/your-form-id'
