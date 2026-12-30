@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Manish Kumar Aada — Web Developer | PHP, Laravel, Node.js &amp; AI-Assisted Engineering</title>
+  <title>Manish Kumar Aada — PHP, Laravel &amp; Node.js Full-Stack Developer</title>
   <meta
     name="description"
     content="Portfolio of Manish Kumar Aada — Web Developer from Indore with 8 years of experience across PHP, Laravel, CodeIgniter, CakePHP, Node.js, AWS, Kafka, Redis, and AI-assisted development. Delivered 30+ projects including work for Forbes, Firstpost, and CNBC-TV18."
   />
   <meta name="author" content="Manish Kumar Aada" />
-  <meta name="theme-color" content="#080c14" />
+  <meta name="theme-color" content="#059669" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -17,7 +17,7 @@
   <meta property="og:title" content="Manish Kumar Aada — PHP / Laravel / Node.js Full-Stack Developer" />
   <meta property="og:description" content="8 years experience · 30+ projects delivered · PHP, Laravel, CakePHP, CodeIgniter, Node.js, MySQL, MongoDB, AWS &amp; AI Agents." />
 
-  <!-- Typography -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -25,124 +25,124 @@
     rel="stylesheet"
   />
 
+  <!-- Bootstrap 5.3 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Custom Light Theme Overrides -->
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to content</a>
-
-  <!-- Subtle Atmospheric Grid Backdrop -->
-  <div class="bg-canvas" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-orb bg-orb-1"></div>
-    <div class="bg-orb bg-orb-2"></div>
-  </div>
-
   <!-- ======================================================================
-       HEADER / NAVBAR
+       BOOTSTRAP STICKY NAVBAR (Mobile Responsive Collapse)
        ====================================================================== -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-inner">
-      <a href="#home" class="brand" aria-label="Manish Kumar Aada Home">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-2" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold font-display text-dark" href="#home">
         <span class="brand-mark">MA</span>
-        <span>Manish<span class="brand-dot">.</span>dev</span>
+        <span>Manish<span class="text-brand">.</span>dev</span>
       </a>
 
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-      <div class="nav-actions">
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle Light / Dark Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-        </button>
-
-        <a href="#contact" class="btn btn-primary btn-sm nav-hire-btn">Hire Me</a>
-
-        <button type="button" class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg>
-        </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2">
+          <a href="resume.html" class="btn btn-outline-secondary btn-sm px-3">Resume</a>
+          <a href="#contact" class="btn btn-brand btn-sm px-3">Hire Me</a>
+        </div>
       </div>
     </div>
-  </header>
-
-  <!-- Mobile Navigation Drawer -->
-  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-    <a href="resume.html" class="btn btn-secondary btn-full mobile-cta">View / Print Resume</a>
-    <a href="#contact" class="btn btn-primary btn-full mobile-cta">Hire Me</a>
   </nav>
 
-  <!-- ======================================================================
-       MAIN CONTENT
-       ====================================================================== -->
-  <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <div class="status-pill">
+  <main>
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero-section py-5" id="home">
+      <div class="container py-lg-4">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-12 col-lg-7">
+            <span class="badge rounded-pill status-badge d-inline-flex align-items-center gap-2 px-3 py-2 mb-3">
               <span class="status-dot" aria-hidden="true"></span>
-              <span>8 Years Experience · Now Using AI Agents for Dev &amp; Testing</span>
-            </div>
+              <span>8 Years Experience · AI-Assisted Dev &amp; Testing</span>
+            </span>
 
-            <h1 class="hero-title">
-              Manish Kumar <span class="gradient-text">Aada</span>
+            <h1 class="hero-title text-dark mb-2">
+              Manish Kumar <span class="text-brand">Aada</span>
             </h1>
 
-            <div class="hero-role" aria-live="polite">
+            <div class="hero-role mb-3" aria-live="polite">
               <span id="typingRole">PHP / Laravel Full-Stack Developer</span>
-              <span class="role-cursor" aria-hidden="true"></span>
             </div>
 
-            <p class="hero-desc">
-              Experienced Web Developer with <strong>8 years</strong> of hands-on expertise in
-              <strong>PHP (Laravel, CodeIgniter, CakePHP)</strong>, <strong>Node.js</strong>, database architecture,
-              server security, and CI/CD pipelines. Delivered <strong>over 30 projects</strong> — from agile apps to
-              high-traffic platforms including <strong>Forbes, Firstpost, and CNBC-TV18</strong>.
+            <p class="lead fs-6 text-secondary mb-4" style="max-width:580px;">
+              Experienced Web Developer with <strong class="text-dark">8 years</strong> of hands-on expertise in
+              <strong class="text-dark">PHP (Laravel, CodeIgniter, CakePHP)</strong>, <strong class="text-dark">Node.js</strong>,
+              database architecture, server security, and CI/CD pipelines. Delivered <strong class="text-dark">over 30 projects</strong> —
+              including high-traffic platforms like <strong class="text-dark">Forbes, Firstpost, and CNBC-TV18</strong>.
             </p>
 
-            <div class="hero-cta">
-              <a href="#projects" class="btn btn-primary">
-                View Work Portfolio
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <div class="d-flex flex-wrap gap-2 hero-cta-group mb-4">
+              <a href="#projects" class="btn btn-brand px-4 py-2">
+                <i class="bi bi-grid-fill me-1"></i> View Projects (6+)
               </a>
-              <a href="resume.html" class="btn btn-secondary">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
-                Resume / CV
+              <a href="resume.html" class="btn btn-outline-brand px-4 py-2">
+                <i class="bi bi-file-earmark-text me-1"></i> Resume / CV
               </a>
-              <a href="#contact" class="btn btn-ghost">Contact Me</a>
-            </div>
-
-            <div class="hero-socials">
-              <span>Connect:</span>
-              <a href="#" data-email-href class="social-link" aria-label="Email Manish Kumar Aada" title="Email">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </a>
-              <a href="#" data-phone-href class="social-link" aria-label="Call Manish Kumar Aada" title="Call">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </a>
-              <a href="#" data-github-href target="_blank" rel="noopener" class="social-link" aria-label="GitHub profile" title="GitHub">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              </a>
-              <a href="#" data-linkedin-href target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn profile" title="LinkedIn">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <a href="cover-letter.html" class="btn btn-outline-secondary px-4 py-2">
+                <i class="bi bi-envelope-paper me-1"></i> Cover Letter
               </a>
             </div>
 
-            <div class="brands-strip">
-              <span class="brands-label">Experience on</span>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-4">
+              <span class="small text-secondary fw-medium me-1">Connect:</span>
+              <a href="#" data-email-href class="social-btn" aria-label="Email" title="Email">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+              <a href="#" data-phone-href class="social-btn" aria-label="Call" title="Call">
+                <i class="bi bi-telephone-fill"></i>
+              </a>
+              <a href="#" data-whatsapp-href target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp" title="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a href="#" data-github-href target="_blank" rel="noopener" class="social-btn" aria-label="GitHub" title="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="#" data-linkedin-href target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+            <div class="pt-3 border-top d-flex flex-wrap align-items-center gap-2">
+              <span class="small text-secondary font-mono-code text-uppercase me-1" style="font-size:0.72rem;">Experience on:</span>
               <span class="brand-pill">Forbes</span>
               <span class="brand-pill">Firstpost</span>
               <span class="brand-pill">CNBC-TV18</span>
@@ -150,461 +150,480 @@
             </div>
           </div>
 
-          <!-- Right Side: Developer Profile & Architecture Card -->
-          <div class="hero-card" aria-label="Developer Profile Summary">
-            <div class="code-bar">
-              <div class="window-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+          <div class="col-12 col-lg-5">
+            <div class="profile-card">
+              <div class="bg-light border-bottom px-3 py-2 d-flex justify-content-between align-items-center">
+                <div class="d-flex gap-1">
+                  <span class="rounded-circle bg-danger d-inline-block" style="width:10px;height:10px;"></span>
+                  <span class="rounded-circle bg-warning d-inline-block" style="width:10px;height:10px;"></span>
+                  <span class="rounded-circle bg-success d-inline-block" style="width:10px;height:10px;"></span>
+                </div>
+                <span class="small text-secondary font-mono-code">manish.config.php</span>
               </div>
-              <span class="code-filename">manish.config.php</span>
-            </div>
 
-            <div class="hero-profile-row">
-              <div class="avatar-monogram" id="heroAvatar" aria-hidden="true">MA</div>
-              <div class="profile-meta">
-                <h2>Manish Kumar Aada</h2>
-                <p>PHP · Laravel · Node.js · AI Agents</p>
-                <span class="profile-location">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                  <span data-location-text>Indore, MP, India</span>
+              <div class="p-3 p-sm-4 d-flex align-items-center gap-3 border-bottom bg-white">
+                <div class="avatar-monogram" id="heroAvatar" aria-hidden="true">MA</div>
+                <div>
+                  <h2 class="h5 fw-bold mb-1">Manish Kumar Aada</h2>
+                  <p class="small text-secondary mb-1">PHP · Laravel · Node.js · AI Agents</p>
+                  <div class="small text-brand fw-semibold">
+                    <i class="bi bi-geo-alt-fill me-1"></i><span data-location-text>Indore, MP, India</span>
+                  </div>
+                </div>
+              </div>
+
+              <pre class="profile-card-code p-3 p-sm-4"><code>&lt;?php
+
+return [
+  'name'       =&gt; 'Manish Kumar Aada',
+  'experience' =&gt; 8, // 2017 – Present
+  'delivered'  =&gt; '30+ projects',
+  'backend'    =&gt; ['Laravel', 'CI', 'CakePHP', 'Node.js'],
+  'scale'      =&gt; ['Kafka', 'Redis', 'AWS S3'],
+  'ai_stack'   =&gt; ['Claude Code', 'LLM API', 'MCP'],
+  'location'   =&gt; 'Indore, MP, India',
+];</code></pre>
+
+              <div class="bg-light border-top px-3 py-2 d-flex justify-content-between align-items-center small font-mono-code">
+                <span class="text-brand fw-semibold d-inline-flex align-items-center gap-1">
+                  <span class="status-dot" style="width:6px;height:6px;"></span> Byteme Tech · Network18
                 </span>
+                <span class="text-secondary" id="istClock">IST · Active</span>
               </div>
-            </div>
-
-            <pre class="code-body"><code><span class="c-kw">&lt;?php</span>
-
-<span class="c-kw">return</span> <span class="c-punc">[</span>
-  <span class="c-str">'name'</span>       <span class="c-punc">=&gt;</span> <span class="c-str">'Manish Kumar Aada'</span><span class="c-punc">,</span>
-  <span class="c-str">'experience'</span> <span class="c-punc">=&gt;</span> <span class="c-num">8</span><span class="c-punc">,</span> <span class="c-key">// 2017 – Present</span>
-  <span class="c-str">'delivered'</span>  <span class="c-punc">=&gt;</span> <span class="c-str">'30+ projects'</span><span class="c-punc">,</span>
-  <span class="c-str">'backend'</span>    <span class="c-punc">=&gt;</span> <span class="c-punc">[</span><span class="c-str">'Laravel'</span><span class="c-punc">,</span> <span class="c-str">'CI'</span><span class="c-punc">,</span> <span class="c-str">'CakePHP'</span><span class="c-punc">,</span> <span class="c-str">'Node.js'</span><span class="c-punc">],</span>
-  <span class="c-str">'scale'</span>      <span class="c-punc">=&gt;</span> <span class="c-punc">[</span><span class="c-str">'Kafka'</span><span class="c-punc">,</span> <span class="c-str">'Redis'</span><span class="c-punc">,</span> <span class="c-str">'AWS S3'</span><span class="c-punc">],</span>
-  <span class="c-str">'ai_stack'</span>   <span class="c-punc">=&gt;</span> <span class="c-punc">[</span><span class="c-str">'Claude Code'</span><span class="c-punc">,</span> <span class="c-str">'LLM API'</span><span class="c-punc">,</span> <span class="c-str">'MCP'</span><span class="c-punc">],</span>
-  <span class="c-str">'location'</span>   <span class="c-punc">=&gt;</span> <span class="c-str">'Indore, MP, India'</span><span class="c-punc">,</span>
-<span class="c-punc">];</span></code></pre>
-
-            <div class="card-footer-strip">
-              <span class="live-badge">
-                <span class="status-dot" style="width:6px;height:6px;animation:none;" aria-hidden="true"></span>
-                Byteme Tech · Network18
-              </span>
-              <span id="istClock">IST · Active</span>
             </div>
           </div>
         </div>
 
-        <!-- Real Metrics Strip -->
-        <div class="metrics-bar reveal" aria-label="Career highlights">
-          <div class="metric-item">
-            <div class="metric-value">8<span>+</span></div>
-            <div class="metric-label">Years Web Dev Experience (2017–Now)</div>
+        <!-- Metrics Strip -->
+        <div class="row g-3 mt-4 mt-lg-5">
+          <div class="col-6 col-lg-3">
+            <div class="clean-card p-3 p-sm-4 text-center h-100">
+              <div class="display-6 fw-bold font-display mb-1">8<span class="text-brand">+</span></div>
+              <div class="small text-secondary">Years Experience (2017–Now)</div>
+            </div>
           </div>
-          <div class="metric-item">
-            <div class="metric-value">30<span>+</span></div>
-            <div class="metric-label">Projects Delivered End-to-End</div>
+          <div class="col-6 col-lg-3">
+            <div class="clean-card p-3 p-sm-4 text-center h-100">
+              <div class="display-6 fw-bold font-display mb-1">30<span class="text-brand">+</span></div>
+              <div class="small text-secondary">Projects Delivered</div>
+            </div>
           </div>
-          <div class="metric-item">
-            <div class="metric-value">6</div>
-            <div class="metric-label">Companies &amp; Product Teams</div>
+          <div class="col-6 col-lg-3">
+            <div class="clean-card p-3 p-sm-4 text-center h-100">
+              <div class="display-6 fw-bold font-display mb-1">6</div>
+              <div class="small text-secondary">Companies &amp; Product Teams</div>
+            </div>
           </div>
-          <div class="metric-item">
-            <div class="metric-value">AI<span>+</span></div>
-            <div class="metric-label">Claude Code, LLM API &amp; MCP</div>
+          <div class="col-6 col-lg-3">
+            <div class="clean-card p-3 p-sm-4 text-center h-100">
+              <div class="display-6 fw-bold font-display mb-1">AI<span class="text-brand">+</span></div>
+              <div class="small text-secondary">Claude Code, LLM API &amp; MCP</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
+    <!-- ====================================================================
          ABOUT SECTION
-         ====================================================================== -->
-    <section class="section section-alt" id="about">
+         ==================================================================== -->
+    <section class="section-pad bg-surface-alt border-bottom" id="about">
       <div class="container">
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <div class="eyebrow">About Me</div>
-            <h2 class="section-title">Full-stack problem solver from database architecture to cloud scale</h2>
-            <p>
-              I'm <strong>Manish Kumar Aada</strong>, a Web Developer based in <strong>Indore, Madhya Pradesh</strong> with <strong>8 years of hands-on experience</strong> building PHP &amp; JavaScript full-stack applications across <strong>Laravel, CodeIgniter, CakePHP, and Node.js</strong>.
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-12 col-lg-8">
+            <span class="eyebrow">About Me</span>
+            <h2 class="fw-bold mb-3">Full-stack problem solver from database architecture to cloud scale</h2>
+            <p class="text-secondary mb-3">
+              I'm <strong class="text-dark">Manish Kumar Aada</strong>, a Web Developer based in
+              <strong class="text-dark">Indore, Madhya Pradesh</strong> with <strong class="text-dark">8 years of hands-on experience</strong>
+              building PHP &amp; JavaScript full-stack applications across <strong class="text-dark">Laravel, CodeIgniter, CakePHP, and Node.js</strong>.
             </p>
-            <p>
-              Currently working with <strong>Byteme Technology Pvt. Ltd. (Network18 Vendor)</strong> on high-traffic platforms — <strong>Forbes, Firstpost, and CNBC-TV18</strong> — combining WordPress-based CMS engineering, Laravel REST APIs, Kafka, Redis, and performance optimization. Beyond shipping <strong>30+ projects</strong>, I've led team coordination, trained fresher developers, and adopted <strong>AI agents (Claude Code, LLM APIs &amp; MCP)</strong> for faster coding and testing.
+            <p class="text-secondary mb-4">
+              Currently working with <strong class="text-dark">Byteme Technology Pvt. Ltd. (Network18 Vendor)</strong> on high-traffic platforms —
+              <strong class="text-dark">Forbes, Firstpost, and CNBC-TV18</strong> — combining WordPress-based CMS engineering, Laravel REST APIs,
+              Kafka, Redis, and performance optimization. Beyond shipping <strong class="text-dark">30+ projects</strong>, I've led team coordination,
+              trained fresher developers, and adopted <strong class="text-dark">AI agents (Claude Code, LLM APIs &amp; MCP)</strong> for faster coding and testing.
             </p>
 
-            <div class="pillars-grid">
-              <div class="pillar-card">
-                <div class="pillar-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg>
+            <div class="row g-3">
+              <div class="col-12 col-sm-4">
+                <div class="clean-card p-3 h-100">
+                  <div class="icon-circle mb-2"><i class="bi bi-database-check fs-5"></i></div>
+                  <h3 class="h6 fw-bold mb-1">DB &amp; Performance</h3>
+                  <p class="small text-secondary mb-0">Schema design, query &amp; code optimization, Redis caching, and Kafka pipelines.</p>
                 </div>
-                <h3>DB &amp; Performance</h3>
-                <p>Schema design, query &amp; code optimization, Redis caching, and Kafka pipelines.</p>
               </div>
-
-              <div class="pillar-card">
-                <div class="pillar-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div class="col-12 col-sm-4">
+                <div class="clean-card p-3 h-100">
+                  <div class="icon-circle mb-2"><i class="bi bi-shield-check fs-5"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Cloud &amp; Security</h3>
+                  <p class="small text-secondary mb-0">AWS services, S3 buckets, Linux server setup, CI/CD pipelines, and server security.</p>
                 </div>
-                <h3>Cloud &amp; Security</h3>
-                <p>AWS services, S3 buckets, Linux server setup, CI/CD pipelines, and server security.</p>
               </div>
-
-              <div class="pillar-card">
-                <div class="pillar-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div class="col-12 col-sm-4">
+                <div class="clean-card p-3 h-100">
+                  <div class="icon-circle mb-2"><i class="bi bi-stars fs-5"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Leadership &amp; AI</h3>
+                  <p class="small text-secondary mb-0">Team coordination, mentoring freshers, and AI-assisted development &amp; testing.</p>
                 </div>
-                <h3>Leadership &amp; AI</h3>
-                <p>Team coordination, mentoring freshers, and AI-assisted development &amp; testing.</p>
               </div>
             </div>
           </div>
 
-          <aside class="facts-card reveal" aria-label="Quick profile facts">
-            <h3>Developer Snapshot</h3>
-            <div class="fact-row">
-              <span class="fact-key">name</span>
-              <span class="fact-val">Manish Kumar Aada</span>
+          <div class="col-12 col-lg-4">
+            <div class="clean-card p-4">
+              <h3 class="h5 fw-bold pb-3 mb-3 border-bottom">Developer Snapshot</h3>
+              <ul class="list-unstyled small mb-4">
+                <li class="d-flex justify-content-between py-2 border-bottom gap-2">
+                  <span class="text-secondary font-mono-code">name</span>
+                  <span class="fw-semibold text-end">Manish Kumar Aada</span>
+                </li>
+                <li class="d-flex justify-content-between py-2 border-bottom gap-2">
+                  <span class="text-secondary font-mono-code">current</span>
+                  <span class="fw-semibold text-end">Byteme Tech (Network18)</span>
+                </li>
+                <li class="d-flex justify-content-between py-2 border-bottom gap-2">
+                  <span class="text-secondary font-mono-code">experience</span>
+                  <span class="fw-semibold text-end">8 Years (2017–Now)</span>
+                </li>
+                <li class="d-flex justify-content-between py-2 border-bottom gap-2">
+                  <span class="text-secondary font-mono-code">projects</span>
+                  <span class="fw-semibold text-end">30+ Delivered</span>
+                </li>
+                <li class="d-flex justify-content-between py-2 border-bottom gap-2">
+                  <span class="text-secondary font-mono-code">phone</span>
+                  <span class="fw-semibold text-end" data-phone-text>+91-9098864464</span>
+                </li>
+                <li class="d-flex justify-content-between py-2 gap-2">
+                  <span class="text-secondary font-mono-code">location</span>
+                  <span class="fw-semibold text-end" data-location-text>Indore, MP, India</span>
+                </li>
+              </ul>
+              <div class="d-grid gap-2">
+                <a href="resume.html" class="btn btn-brand btn-sm">Open Printable Resume</a>
+                <a href="cover-letter.html" class="btn btn-outline-secondary btn-sm">Open Cover Letter</a>
+              </div>
             </div>
-            <div class="fact-row">
-              <span class="fact-key">current</span>
-              <span class="fact-val">Byteme Tech (Network18)</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">experience</span>
-              <span class="fact-val">8 Years (2017–Now)</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">projects</span>
-              <span class="fact-val">30+ Delivered</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">phone</span>
-              <span class="fact-val" data-phone-text>+91-9098864464</span>
-            </div>
-            <div class="fact-row">
-              <span class="fact-key">location</span>
-              <span class="fact-val" data-location-text>Indore, MP, India</span>
-            </div>
-
-            <div class="fact-actions">
-              <a href="resume.html" class="btn btn-primary btn-full btn-sm">Open Printable Resume</a>
-              <a href="#contact" class="btn btn-secondary btn-full btn-sm">Get In Touch</a>
-            </div>
-          </aside>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SKILLS & TECH STACK
-         ====================================================================== -->
-    <section class="section" id="skills">
+    <!-- ====================================================================
+         SKILLS SECTION
+         ==================================================================== -->
+    <section class="section-pad border-bottom" id="skills">
       <div class="container">
-        <div class="section-header center reveal">
-          <div class="eyebrow">Professional Skills</div>
-          <h2 class="section-title">Full-stack, cloud &amp; AI-assisted toolkit</h2>
-          <p class="section-subtitle">
+        <div class="text-center mx-auto mb-5" style="max-width:660px;">
+          <span class="eyebrow">Professional Skills</span>
+          <h2 class="fw-bold mb-2">Full-stack, cloud &amp; AI-assisted toolkit</h2>
+          <p class="text-secondary mb-0">
             Hands-on across PHP frameworks, Node.js APIs, high-scale caching/streaming, AWS infrastructure, and modern AI workflows.
           </p>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-category reveal">
-            <div class="skill-cat-head">
-              <div class="skill-cat-title">
-                <div class="skill-cat-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-                </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <div class="clean-card p-4 h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-circle"><i class="bi bi-code-slash fs-5"></i></div>
                 <div>
-                  <h3>Back-End Frameworks</h3>
-                  <span>Core server &amp; CMS engineering</span>
+                  <h3 class="h5 fw-bold mb-0">Back-End Frameworks</h3>
+                  <div class="small text-secondary">Core server &amp; CMS engineering</div>
                 </div>
               </div>
-            </div>
-            <div class="skill-chips">
-              <span class="skill-chip">PHP <span class="skill-level">8 yrs</span></span>
-              <span class="skill-chip">Laravel <span class="skill-level">Expert</span></span>
-              <span class="skill-chip">CodeIgniter <span class="skill-level">Expert</span></span>
-              <span class="skill-chip">CakePHP <span class="skill-level alt">Strong</span></span>
-              <span class="skill-chip">Node.js <span class="skill-level alt">Strong</span></span>
-              <span class="skill-chip">WordPress CMS</span>
-              <span class="skill-chip">REST APIs</span>
-              <span class="skill-chip">3rd-Party API Integration</span>
-              <span class="skill-chip">Payment Gateways</span>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">PHP <span class="lvl">8 yrs</span></span>
+                <span class="skill-chip">Laravel <span class="lvl">Expert</span></span>
+                <span class="skill-chip">CodeIgniter <span class="lvl">Expert</span></span>
+                <span class="skill-chip">CakePHP <span class="lvl">Strong</span></span>
+                <span class="skill-chip">Node.js <span class="lvl">Strong</span></span>
+                <span class="skill-chip">WordPress CMS</span>
+                <span class="skill-chip">REST APIs</span>
+                <span class="skill-chip">3rd-Party API Integration</span>
+                <span class="skill-chip">Payment Gateways</span>
+              </div>
             </div>
           </div>
 
-          <div class="skill-category reveal">
-            <div class="skill-cat-head">
-              <div class="skill-cat-title">
-                <div class="skill-cat-icon sky" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="3" rx="2"/><path d="M7 21h10"/><path d="M12 17v4"/></svg>
-                </div>
+          <div class="col-12 col-md-6">
+            <div class="clean-card p-4 h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-circle"><i class="bi bi-laptop fs-5"></i></div>
                 <div>
-                  <h3>Front-End</h3>
-                  <span>Responsive web interfaces</span>
+                  <h3 class="h5 fw-bold mb-0">Front-End</h3>
+                  <div class="small text-secondary">Responsive web interfaces</div>
                 </div>
               </div>
-            </div>
-            <div class="skill-chips">
-              <span class="skill-chip">HTML5</span>
-              <span class="skill-chip">CSS3</span>
-              <span class="skill-chip">JavaScript</span>
-              <span class="skill-chip">jQuery</span>
-              <span class="skill-chip">AJAX</span>
-              <span class="skill-chip">Bootstrap</span>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">HTML5</span>
+                <span class="skill-chip">CSS3</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">jQuery</span>
+                <span class="skill-chip">AJAX</span>
+                <span class="skill-chip">Bootstrap 5</span>
+              </div>
             </div>
           </div>
 
-          <div class="skill-category reveal">
-            <div class="skill-cat-head">
-              <div class="skill-cat-title">
-                <div class="skill-cat-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
-                </div>
+          <div class="col-12 col-md-6">
+            <div class="clean-card p-4 h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-circle"><i class="bi bi-hdd-stack fs-5"></i></div>
                 <div>
-                  <h3>Database, Cloud &amp; Server</h3>
-                  <span>Scale, storage &amp; DevOps</span>
+                  <h3 class="h5 fw-bold mb-0">Database, Cloud &amp; Server</h3>
+                  <div class="small text-secondary">Scale, storage &amp; DevOps</div>
                 </div>
               </div>
-            </div>
-            <div class="skill-chips">
-              <span class="skill-chip">MySQL <span class="skill-level">Expert</span></span>
-              <span class="skill-chip">MongoDB</span>
-              <span class="skill-chip">SQLite</span>
-              <span class="skill-chip">Redis</span>
-              <span class="skill-chip">Kafka</span>
-              <span class="skill-chip">AWS Services</span>
-              <span class="skill-chip">AWS S3 Bucket</span>
-              <span class="skill-chip">Linux &amp; Server Setup</span>
-              <span class="skill-chip">CI/CD &amp; Git Operations</span>
-              <span class="skill-chip">Cloud Computing</span>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">MySQL <span class="lvl">Expert</span></span>
+                <span class="skill-chip">MongoDB</span>
+                <span class="skill-chip">SQLite</span>
+                <span class="skill-chip">Redis</span>
+                <span class="skill-chip">Kafka</span>
+                <span class="skill-chip">AWS Services</span>
+                <span class="skill-chip">AWS S3 Bucket</span>
+                <span class="skill-chip">Linux &amp; Server Setup</span>
+                <span class="skill-chip">CI/CD &amp; Git Operations</span>
+                <span class="skill-chip">Cloud Computing</span>
+              </div>
             </div>
           </div>
 
-          <div class="skill-category ai-highlight reveal">
-            <div class="skill-cat-head">
-              <div class="skill-cat-title">
-                <div class="skill-cat-icon sky" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/></svg>
-                </div>
+          <div class="col-12 col-md-6">
+            <div class="clean-card ai-card p-4 h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-circle"><i class="bi bi-cpu fs-5"></i></div>
                 <div>
-                  <h3>AI-Assisted Engineering</h3>
-                  <span>Modern productivity workflow</span>
+                  <h3 class="h5 fw-bold mb-0">AI-Assisted Engineering</h3>
+                  <div class="small text-secondary">Modern productivity workflow</div>
                 </div>
               </div>
-            </div>
-            <div class="skill-chips">
-              <span class="skill-chip">AI Agents (Claude Code) <span class="skill-level">Active</span></span>
-              <span class="skill-chip">AI-Assisted Testing <span class="skill-level">Active</span></span>
-              <span class="skill-chip">LLM API &amp; MCP <span class="skill-level alt">Modern</span></span>
-              <span class="skill-chip">Code Optimization</span>
-              <span class="skill-chip">Test Cases</span>
-              <span class="skill-chip">Team Mentoring</span>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">AI Agents (Claude Code) <span class="lvl">Active</span></span>
+                <span class="skill-chip">AI-Assisted Testing <span class="lvl">Active</span></span>
+                <span class="skill-chip">LLM API &amp; MCP <span class="lvl">Modern</span></span>
+                <span class="skill-chip">Code Optimization</span>
+                <span class="skill-chip">Test Cases</span>
+                <span class="skill-chip">Team Mentoring</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         PROJECTS SECTION (6 Core Portfolio Projects · 30+ Delivered)
-         ====================================================================== -->
-    <section class="section section-alt" id="projects">
+    <!-- ====================================================================
+         PROJECTS SECTION (6 Core Projects · 30+ Delivered)
+         ==================================================================== -->
+    <section class="section-pad bg-surface-alt border-bottom" id="projects">
       <div class="container">
-        <div class="section-header center reveal">
-          <div class="eyebrow">Work Portfolio</div>
-          <h2 class="section-title">Featured projects from 30+ delivered apps</h2>
-          <p class="section-subtitle">
+        <div class="text-center mx-auto mb-4" style="max-width:680px;">
+          <span class="eyebrow">Work Portfolio</span>
+          <h2 class="fw-bold mb-2">Featured projects from 30+ delivered apps</h2>
+          <p class="text-secondary mb-0">
             Highlights across CRM, Maritime PMS, Node.js School REST APIs, E-Commerce, Live News CMS, and Local Search.
           </p>
         </div>
 
-        <div class="filter-bar reveal" role="group" aria-label="Filter projects by technology">
-          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects (6)</button>
-          <button type="button" class="filter-btn" data-filter="laravel" aria-pressed="false">Laravel &amp; CakePHP</button>
-          <button type="button" class="filter-btn" data-filter="php" aria-pressed="false">CodeIgniter &amp; PHP</button>
-          <button type="button" class="filter-btn" data-filter="nodejs" aria-pressed="false">Node.js</button>
-          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+        <div class="d-flex flex-wrap justify-content-center gap-2 filter-bar mb-4" role="group" aria-label="Filter projects">
+          <button type="button" class="btn btn-sm btn-brand active rounded-pill px-3" data-filter="all" aria-pressed="true">All Projects (6)</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-filter="laravel" aria-pressed="false">Laravel &amp; CakePHP</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-filter="php" aria-pressed="false">CodeIgniter &amp; PHP</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-filter="nodejs" aria-pressed="false">Node.js</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
         </div>
 
-        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="row g-4" id="projectsGrid"></div>
 
-        <div class="more-projects-banner reveal">
+        <div class="clean-card bg-brand-soft border-success-subtle p-4 mt-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
           <div>
-            <h3>30+ total projects delivered &amp; fresher mentoring</h3>
-            <p>Beyond these 6 featured builds, I've contributed to many complex team modules and trained fresher developers to ramp up smoothly on production projects.</p>
+            <h3 class="h5 fw-bold mb-1">30+ total projects delivered &amp; fresher mentoring</h3>
+            <p class="small text-secondary mb-0">Beyond these 6 featured builds, I've contributed to many complex team modules and trained fresher developers on live projects.</p>
           </div>
-          <a href="#contact" class="btn btn-primary btn-sm">Discuss Your Project</a>
+          <a href="#contact" class="btn btn-brand btn-sm px-4 flex-shrink-0">Discuss Your Project</a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
+    <!-- ====================================================================
          EXPERIENCE TIMELINE (All 6 Companies)
-         ====================================================================== -->
-    <section class="section" id="experience">
+         ==================================================================== -->
+    <section class="section-pad border-bottom" id="experience">
       <div class="container">
-        <div class="section-header center reveal">
-          <div class="eyebrow">Work Experience</div>
-          <h2 class="section-title">8 years across 6 companies (2017 — Now)</h2>
-          <p class="section-subtitle">
+        <div class="text-center mx-auto mb-5" style="max-width:680px;">
+          <span class="eyebrow">Work Experience</span>
+          <h2 class="fw-bold mb-2">8 years across 6 companies (2017 — Now)</h2>
+          <p class="text-secondary mb-0">
             Growing from Core PHP fundamentals to building high-traffic platforms for Forbes, Firstpost, and CNBC-TV18 with AI-assisted workflows.
           </p>
         </div>
 
-        <div class="timeline" id="experienceTimeline"></div>
+        <div class="mx-auto" style="max-width:860px;">
+          <div class="timeline-list" id="experienceTimeline"></div>
+        </div>
       </div>
     </section>
 
-    <!-- ======================================================================
+    <!-- ====================================================================
          EDUCATION SECTION
-         ====================================================================== -->
-    <section class="section section-alt" id="education">
+         ==================================================================== -->
+    <section class="section-pad bg-surface-alt border-bottom" id="education">
       <div class="container">
-        <div class="section-header center reveal">
-          <div class="eyebrow">Education</div>
-          <h2 class="section-title">Academic background</h2>
+        <div class="text-center mx-auto mb-4" style="max-width:640px;">
+          <span class="eyebrow">Education</span>
+          <h2 class="fw-bold mb-0">Academic background</h2>
         </div>
 
-        <div class="edu-grid" id="educationGrid"></div>
+        <div class="row g-4" id="educationGrid"></div>
       </div>
     </section>
 
-    <!-- ======================================================================
+    <!-- ====================================================================
          CONTACT SECTION
-         ====================================================================== -->
-    <section class="section" id="contact">
+         ==================================================================== -->
+    <section class="section-pad" id="contact">
       <div class="container">
-        <div class="contact-grid">
-          <div class="reveal">
-            <div class="eyebrow">Get In Touch</div>
-            <h2 class="section-title">Let's work together on your next project</h2>
-            <p class="section-subtitle">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-12 col-lg-5">
+            <span class="eyebrow">Get In Touch</span>
+            <h2 class="fw-bold mb-2">Let's work together on your next project</h2>
+            <p class="text-secondary mb-4">
               Available for full-stack PHP / Laravel / Node.js roles, CMS optimization, API integrations, AWS setups, and freelance web development.
             </p>
 
-            <div class="contact-cards">
-              <div class="contact-info-card">
-                <div class="contact-info-left">
-                  <div class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                  </div>
-                  <div style="min-width:0;">
-                    <div class="contact-info-label">Email</div>
-                    <div class="contact-info-value" data-email-text>Manish.aada05@gmail.com</div>
+            <div class="d-grid gap-3">
+              <div class="clean-card p-3 d-flex align-items-center justify-content-between gap-2">
+                <div class="d-flex align-items-center gap-3 min-w-0">
+                  <div class="icon-circle"><i class="bi bi-envelope-fill"></i></div>
+                  <div class="text-truncate">
+                    <div class="small text-secondary font-mono-code" style="font-size:0.7rem;">EMAIL</div>
+                    <div class="fw-semibold small text-truncate" data-email-text>Manish.aada05@gmail.com</div>
                   </div>
                 </div>
-                <button type="button" class="btn btn-secondary btn-sm" id="copyEmailBtn">Copy</button>
+                <button type="button" class="btn btn-sm btn-outline-secondary flex-shrink-0" id="copyEmailBtn">Copy</button>
               </div>
 
-              <div class="contact-info-card">
-                <div class="contact-info-left">
-                  <div class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                  </div>
+              <div class="clean-card p-3 d-flex align-items-center justify-content-between gap-2">
+                <div class="d-flex align-items-center gap-3">
+                  <div class="icon-circle"><i class="bi bi-whatsapp"></i></div>
                   <div>
-                    <div class="contact-info-label">Phone / WhatsApp</div>
-                    <div class="contact-info-value" data-phone-text>+91-9098864464</div>
+                    <div class="small text-secondary font-mono-code" style="font-size:0.7rem;">PHONE / WHATSAPP</div>
+                    <div class="fw-semibold small" data-phone-text>+91-9098864464</div>
                   </div>
                 </div>
-                <a href="#" data-whatsapp-href target="_blank" rel="noopener" class="btn btn-secondary btn-sm">WhatsApp</a>
+                <a href="#" data-whatsapp-href target="_blank" rel="noopener" class="btn btn-sm btn-outline-brand flex-shrink-0">Chat</a>
               </div>
 
-              <div class="contact-info-card">
-                <div class="contact-info-left">
-                  <div class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                  </div>
-                  <div>
-                    <div class="contact-info-label">Location</div>
-                    <div class="contact-info-value" data-location-text>Indore, MP, India</div>
-                  </div>
+              <div class="clean-card p-3 d-flex align-items-center gap-3">
+                <div class="icon-circle"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <div class="small text-secondary font-mono-code" style="font-size:0.7rem;">LOCATION</div>
+                  <div class="fw-semibold small" data-location-text>Indore, MP, India</div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="contact-form-card reveal">
-            <form id="contactForm" action="contact.php" method="POST" novalidate>
-              <!-- Anti-spam honeypot field -->
-              <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="col-12 col-lg-7">
+            <div class="clean-card p-4 p-sm-4 p-md-5 shadow-sm">
+              <form id="contactForm" action="contact.php" method="POST" novalidate>
+                <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="contactName">Your Name</label>
-                  <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. Rahul Sharma" required />
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-sm-6">
+                    <label for="contactName" class="form-label small fw-semibold">Your Name</label>
+                    <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. Rahul Sharma" required />
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <label for="contactEmail" class="form-label small fw-semibold">Email Address</label>
+                    <input type="email" id="contactEmail" name="email" class="form-control" placeholder="you@company.com" required />
+                  </div>
                 </div>
-                <div class="form-group">
-                  <label for="contactEmail">Email Address</label>
-                  <input type="email" id="contactEmail" name="email" class="form-control" placeholder="you@company.com" required />
+
+                <div class="mb-3">
+                  <label for="contactSubject" class="form-label small fw-semibold">Subject</label>
+                  <input type="text" id="contactSubject" name="subject" class="form-control" placeholder="Project Inquiry / Hiring Opportunity" />
                 </div>
-              </div>
 
-              <div class="form-group">
-                <label for="contactSubject">Subject</label>
-                <input type="text" id="contactSubject" name="subject" class="form-control" placeholder="Project Inquiry / Hiring Opportunity" />
-              </div>
+                <div class="mb-3">
+                  <label for="contactMessage" class="form-label small fw-semibold">Project Details or Message</label>
+                  <textarea id="contactMessage" name="message" class="form-control" rows="5" placeholder="Share your project scope, tech stack, or role details..." required></textarea>
+                </div>
 
-              <div class="form-group">
-                <label for="contactMessage">Project Details or Message</label>
-                <textarea id="contactMessage" name="message" class="form-control" placeholder="Share your project scope, tech stack, or role details..." required></textarea>
-              </div>
+                <button type="submit" class="btn btn-brand w-100 py-2" id="formSubmitBtn">
+                  Send Message
+                </button>
 
-              <button type="submit" class="btn btn-primary btn-full" id="formSubmitBtn">
-                Send Message
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-              </button>
-
-              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-              <p class="form-note">
-                Sends directly via <code class="mono">contact.php</code> on local WAMP, or via your email app / Formspree / Web3Forms when live on GitHub Pages.
-              </p>
-            </form>
+                <div id="formStatus" class="d-none" role="status" aria-live="polite"></div>
+                <p class="small text-secondary mt-3 mb-0">
+                  Sends via <code class="font-mono-code">contact.php</code> on local WAMP, or via your email app / Formspree / Web3Forms on GitHub Pages.
+                </p>
+              </form>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ======================================================================
+  <!-- ====================================================================
        FOOTER
-       ====================================================================== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-copy">
-        &copy; <span id="currentYear">2026</span> <strong>Manish Kumar Aada</strong> · Indore, MP, India.
+       ==================================================================== -->
+  <footer class="bg-surface-alt border-top py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 small text-secondary">
+      <div>
+        &copy; <span id="currentYear">2026</span> <strong class="text-dark">Manish Kumar Aada</strong> · Indore, MP, India.
       </div>
-      <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="resume.html">Resume</a>
-        <a href="#contact">Contact</a>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="#home" class="text-secondary text-decoration-none">Home</a>
+        <a href="#projects" class="text-secondary text-decoration-none">Projects</a>
+        <a href="#experience" class="text-secondary text-decoration-none">Experience</a>
+        <a href="resume.html" class="text-secondary text-decoration-none">Resume</a>
+        <a href="cover-letter.html" class="text-secondary text-decoration-none">Cover Letter</a>
+        <a href="#contact" class="text-secondary text-decoration-none">Contact</a>
       </div>
     </div>
   </footer>
 
-  <!-- Case Study Modal -->
-  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Close project details">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-      </button>
-      <div id="modalBody"></div>
+  <!-- Bootstrap Project Details Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h3 class="modal-title h5 fw-bold" id="modalTitle">Project Details</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+        <div class="modal-footer">
+          <a href="#contact" class="btn btn-brand btn-sm" data-bs-dismiss="modal">Discuss Similar Project</a>
+          <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- Back To Top Button -->
+  <!-- Back To Top -->
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
-    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+    <i class="bi bi-arrow-up"></i>
   </button>
 
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite">
-    <span class="toast-dot" aria-hidden="true"></span>
-    <span id="toastMsg">Notification</span>
+  <!-- Bootstrap Toast -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small" id="appToastMsg">Notification</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
   </div>
 
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
   <script src="assets/js/data.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
